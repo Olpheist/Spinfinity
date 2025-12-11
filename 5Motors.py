@@ -4,7 +4,7 @@
 
 import RPi.GPIO as GPIO
 import time
-from Tkinter import *
+from tkinter import *
 #import Tkinter.font
 
 # Libraries Imported successfully
